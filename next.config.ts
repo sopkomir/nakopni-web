@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Sanity CDN and YouTube already serve resized/encoded images.
+    // Bypass Vercel's image optimizer to avoid a second transformation
+    // and unnecessary Vercel Image Optimization usage.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
