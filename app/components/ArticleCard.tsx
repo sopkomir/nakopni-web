@@ -49,7 +49,7 @@ export default function ArticleCard({
             className="block w-full overflow-hidden rounded-xl md:w-[160px] md:shrink-0"
           >
             <Image
-              src={urlForImage(post.image).width(800).height(450).fit("max").url()}
+              src={urlForImage(post.image).width(800).height(450).fit("crop").url()}
               alt={post.title}
               width={800}
               height={450}
