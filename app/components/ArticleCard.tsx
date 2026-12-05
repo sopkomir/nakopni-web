@@ -49,10 +49,10 @@ export default function ArticleCard({
             className="block w-full overflow-hidden rounded-xl md:w-[160px] md:shrink-0"
           >
             <Image
-              src={urlForImage(post.image).width(480).height(480).fit("max").url()}
+              src={urlForImage(post.image).width(800).height(450).fit("max").url()}
               alt={post.title}
-              width={480}
-              height={480}
+              width={800}
+              height={450}
               sizes="(max-width: 768px) 100vw, 160px"
               className="w-full h-auto transition-transform duration-500 hover:scale-105"
             />
